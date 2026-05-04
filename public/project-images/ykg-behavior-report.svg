@@ -1,0 +1,82 @@
+<svg width="1200" height="820" viewBox="0 0 1200 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="820" rx="48" fill="#F8F4EE"/>
+  <rect x="38" y="38" width="1124" height="744" rx="40" fill="#FFFDF9" stroke="#E7DED2" stroke-width="2"/>
+
+  <g opacity="0.95">
+    <rect x="318" y="84" width="564" height="194" rx="18" fill="#FCFAF6"/>
+    <text x="600" y="118" fill="#4B5563" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="26" font-weight="600" text-anchor="middle">Behavior drop by audience source and content blocks</text>
+
+    <line x1="378" y1="230" x2="836" y2="230" stroke="#D8D1C6" stroke-width="2"/>
+    <line x1="378" y1="192" x2="836" y2="192" stroke="#ECE4D8" stroke-width="2"/>
+    <line x1="378" y1="154" x2="836" y2="154" stroke="#ECE4D8" stroke-width="2"/>
+    <line x1="378" y1="116" x2="836" y2="116" stroke="#ECE4D8" stroke-width="2"/>
+
+    <rect x="404" y="110" width="34" height="120" fill="#7A7A7A"/>
+    <rect x="462" y="124" width="34" height="106" fill="#939393"/>
+    <rect x="520" y="136" width="34" height="94" fill="#A1A1A1"/>
+    <rect x="578" y="128" width="34" height="102" fill="#8B8B8B"/>
+    <rect x="636" y="142" width="34" height="88" fill="#A9A9A9"/>
+    <rect x="694" y="132" width="34" height="98" fill="#919191"/>
+    <rect x="752" y="146" width="34" height="84" fill="#B0B0B0"/>
+
+    <text x="421" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">AUST</text>
+    <text x="479" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">JP</text>
+    <text x="537" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">HK</text>
+    <text x="595" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">TH</text>
+    <text x="653" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">PH</text>
+    <text x="711" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">SG</text>
+    <text x="769" y="256" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">ID</text>
+  </g>
+
+  <g opacity="0.95">
+    <rect x="318" y="314" width="564" height="194" rx="18" fill="#FCFAF6"/>
+    <text x="600" y="348" fill="#4B5563" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="26" font-weight="600" text-anchor="middle">Landing structure test by key purchase messages</text>
+
+    <line x1="378" y1="460" x2="836" y2="460" stroke="#D8D1C6" stroke-width="2"/>
+    <line x1="378" y1="422" x2="836" y2="422" stroke="#ECE4D8" stroke-width="2"/>
+    <line x1="378" y1="384" x2="836" y2="384" stroke="#ECE4D8" stroke-width="2"/>
+    <line x1="378" y1="346" x2="836" y2="346" stroke="#ECE4D8" stroke-width="2"/>
+
+    <rect x="404" y="352" width="34" height="108" fill="#7A7A7A"/>
+    <rect x="462" y="340" width="34" height="120" fill="#8D8D8D"/>
+    <rect x="520" y="366" width="34" height="94" fill="#A9A9A9"/>
+    <rect x="578" y="360" width="34" height="100" fill="#9B9B9B"/>
+    <rect x="636" y="370" width="34" height="90" fill="#B2B2B2"/>
+    <rect x="694" y="344" width="34" height="116" fill="#8F8F8F"/>
+    <rect x="752" y="378" width="34" height="82" fill="#BCBCBC"/>
+
+    <text x="421" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">AUST</text>
+    <text x="479" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">JP</text>
+    <text x="537" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">HK</text>
+    <text x="595" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">TH</text>
+    <text x="653" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">PH</text>
+    <text x="711" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">SG</text>
+    <text x="769" y="486" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">ID</text>
+  </g>
+
+  <g opacity="0.95">
+    <rect x="318" y="544" width="564" height="194" rx="18" fill="#FCFAF6"/>
+    <text x="600" y="578" fill="#4B5563" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="26" font-weight="600" text-anchor="middle">Weekly reporting automation and campaign behavior review</text>
+
+    <line x1="378" y1="690" x2="836" y2="690" stroke="#D8D1C6" stroke-width="2"/>
+    <line x1="378" y1="652" x2="836" y2="652" stroke="#ECE4D8" stroke-width="2"/>
+    <line x1="378" y1="614" x2="836" y2="614" stroke="#ECE4D8" stroke-width="2"/>
+    <line x1="378" y1="576" x2="836" y2="576" stroke="#ECE4D8" stroke-width="2"/>
+
+    <rect x="404" y="582" width="34" height="108" fill="#878787"/>
+    <rect x="462" y="572" width="34" height="118" fill="#989898"/>
+    <rect x="520" y="598" width="34" height="92" fill="#B3B3B3"/>
+    <rect x="578" y="590" width="34" height="100" fill="#A1A1A1"/>
+    <rect x="636" y="602" width="34" height="88" fill="#BFBFBF"/>
+    <rect x="694" y="586" width="34" height="104" fill="#949494"/>
+    <rect x="752" y="610" width="34" height="80" fill="#C6C6C6"/>
+
+    <text x="421" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">AUST</text>
+    <text x="479" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">JP</text>
+    <text x="537" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">HK</text>
+    <text x="595" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">TH</text>
+    <text x="653" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">PH</text>
+    <text x="711" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">SG</text>
+    <text x="769" y="716" fill="#6B7280" font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="18" text-anchor="middle">ID</text>
+  </g>
+</svg>
